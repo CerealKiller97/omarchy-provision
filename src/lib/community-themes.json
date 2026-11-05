@@ -2,11 +2,25 @@
 	"source": "omacom/omarchy-site@master/src/data/themes.json",
 	"themes": [
 		{
+			"name": "Abyssal Cartographer",
+			"slug": "abyssal-cartographer",
+			"author": "leaflessbranch",
+			"url": "https://github.com/leaflessbranch/omarchy-abyssal-cartographer-theme",
+			"image": "themes/community/abyssal-cartographer-28849ff8.webp"
+		},
+		{
 			"name": "Aetheria",
 			"slug": "aetheria",
 			"author": "JJDizz1L",
 			"url": "https://github.com/JJDizz1L/aetheria",
 			"image": "themes/community/aetheria-51ccf4ca.webp"
+		},
+		{
+			"name": "Alberta",
+			"slug": "alberta",
+			"author": "dmcarrington",
+			"url": "https://github.com/dmcarrington/omarchy-alberta-theme",
+			"image": "themes/community/alberta-7f1cfe6c.webp"
 		},
 		{
 			"name": "All Hallow's Eve",
@@ -21,6 +35,13 @@
 			"author": "tahfizhabib",
 			"url": "https://github.com/tahfizhabib/omarchy-amberbyte-theme",
 			"image": "themes/community/amberbyte-0a85bf3b.webp"
+		},
+		{
+			"name": "Apollo After Dark",
+			"slug": "apollo-after-dark",
+			"author": "leaflessbranch",
+			"url": "https://github.com/leaflessbranch/omarchy-apollo-after-dark-theme",
+			"image": "themes/community/apollo-after-dark-950c0434.webp"
 		},
 		{
 			"name": "Arc Blueberry",
@@ -51,6 +72,13 @@
 			"image": "themes/community/ash-ba6c88f6.webp"
 		},
 		{
+			"name": "Astral",
+			"slug": "astral",
+			"author": "brmnl",
+			"url": "https://github.com/brmnl/omarchy-astral-theme",
+			"image": "themes/community/astral-73fcd90b.webp"
+		},
+		{
 			"name": "Atelier",
 			"slug": "atelier",
 			"author": "atif-1402",
@@ -63,6 +91,13 @@
 			"author": "bjarneo",
 			"url": "https://github.com/bjarneo/omarchy-aura-theme",
 			"image": "themes/community/aura-3ecf84a3.webp"
+		},
+		{
+			"name": "Aurora",
+			"slug": "aurora",
+			"author": "thevideinfra",
+			"url": "https://github.com/thevideinfra/omarchy-aurora-theme",
+			"image": "themes/community/aurora-bb78d99c.webp"
 		},
 		{
 			"name": "Autumn",
@@ -86,6 +121,13 @@
 			"image": "themes/community/azure-glow-53fe7c90.webp"
 		},
 		{
+			"name": "BASH the Linux Boss",
+			"slug": "bash-the-linux-boss",
+			"author": "darwin1811-newdev",
+			"url": "https://github.com/darwin1811-newdev/omarchy-bash-the-linux-boss-theme",
+			"image": "themes/community/bash-the-linux-boss-5e3c2d7e.webp"
+		},
+		{
 			"name": "Batman",
 			"slug": "batman",
 			"author": "OldJobobo",
@@ -105,6 +147,13 @@
 			"author": "somerocketeer",
 			"url": "https://github.com/somerocketeer/omarchy-bauhaus-theme",
 			"image": "themes/community/bauhaus-fc074ee1.webp"
+		},
+		{
+			"name": "Bellerophon",
+			"slug": "bellerophon",
+			"author": "janooh37-hue",
+			"url": "https://github.com/janooh37-hue/omarchy-bellerophon-theme",
+			"image": "themes/community/bellerophon-58a69089.webp"
 		},
 		{
 			"name": "Biscuit de Mar Dark",
@@ -128,6 +177,13 @@
 			"image": "themes/community/black-gold-8992d3fb.webp"
 		},
 		{
+			"name": "Black Mesa",
+			"slug": "black-mesa",
+			"author": "Shiver-dev01",
+			"url": "https://github.com/Shiver-dev01/omarchy-black-mesa-theme",
+			"image": "themes/community/black-mesa-218ecf98.webp"
+		},
+		{
 			"name": "Black Sand",
 			"slug": "black-sand",
 			"author": "pkovzz",
@@ -140,6 +196,13 @@
 			"author": "HANCORE-linux",
 			"url": "https://github.com/HANCORE-linux/omarchy-blackturq-theme",
 			"image": "themes/community/black-turq-c1c72bab.webp"
+		},
+		{
+			"name": "Bloodmoon",
+			"slug": "bloodmoon",
+			"author": "supremacyvx",
+			"url": "https://github.com/supremacyvx/omarchy-bloodmoon-theme",
+			"image": "themes/community/bloodmoon-0358db1b.webp"
 		},
 		{
 			"name": "Blue Ridge Dark",
@@ -170,6 +233,13 @@
 			"image": "themes/community/castle-on-a-lake-0ebcaefa.webp"
 		},
 		{
+			"name": "Cathedral of Static",
+			"slug": "cathedral-of-static",
+			"author": "leaflessbranch",
+			"url": "https://github.com/leaflessbranch/omarchy-cathedral-of-static-theme",
+			"image": "themes/community/cathedral-of-static-8eb053b8.webp"
+		},
+		{
 			"name": "Catppuccin Mocha Dark",
 			"slug": "catppuccin-dark",
 			"author": "Luquatic",
@@ -191,6 +261,13 @@
 			"image": "themes/community/cincinnati-94f934bc.webp"
 		},
 		{
+			"name": "Circuit Horizon",
+			"slug": "circuit-horizon",
+			"author": "jennabrinning",
+			"url": "https://github.com/jennabrinning/omarchy-circuit-horizon-theme",
+			"image": "themes/community/circuit-horizon-18020632.webp"
+		},
+		{
 			"name": "Citrus Cynapse",
 			"slug": "citrus-cynapse",
 			"author": "Grey-007",
@@ -203,6 +280,13 @@
 			"author": "OldJobobo",
 			"url": "https://github.com/OldJobobo/omarchy-city-783-theme",
 			"image": "themes/community/city-783-f03af546.webp"
+		},
+		{
+			"name": "Coaster",
+			"slug": "coaster",
+			"author": "londospark",
+			"url": "https://github.com/londospark/omarchy-coaster-theme",
+			"image": "themes/community/coaster-1b8b7f53.webp"
 		},
 		{
 			"name": "Cobalt2",
@@ -233,6 +317,13 @@
 			"image": "themes/community/commit-86ba2c12.webp"
 		},
 		{
+			"name": "Cozy Harbor AE86",
+			"slug": "cozy-ui",
+			"author": "arsh240311",
+			"url": "https://github.com/arsh240311/omarchy-cozy-ui",
+			"image": "themes/community/cozy-harbor-ae86-aa0da1ca.webp"
+		},
+		{
 			"name": "CpUnk",
 			"slug": "cpunk",
 			"author": "stannorbvb-cmd",
@@ -254,6 +345,20 @@
 			"image": "themes/community/crimson-gold-747d871f.webp"
 		},
 		{
+			"name": "Cryogenic Orchard",
+			"slug": "cryogenic-orchard",
+			"author": "leaflessbranch",
+			"url": "https://github.com/leaflessbranch/omarchy-cryogenic-orchard-theme",
+			"image": "themes/community/cryogenic-orchard-9d5b07b7.webp"
+		},
+		{
+			"name": "Cyber Ember",
+			"slug": "cyber-ember",
+			"author": "berriosb",
+			"url": "https://github.com/berriosb/omarchy-cyber-ember-theme",
+			"image": "themes/community/cyber-ember-630f2f59.webp"
+		},
+		{
 			"name": "Darcula",
 			"slug": "darcula",
 			"author": "noahljungberg",
@@ -261,11 +366,25 @@
 			"image": "themes/community/darcula-f6f2e06d.webp"
 		},
 		{
+			"name": "Darkula",
+			"slug": "darkula",
+			"author": "sebday",
+			"url": "https://github.com/sebday/omarchy-darkula-theme",
+			"image": "themes/community/darkula-a5c0693e.webp"
+		},
+		{
 			"name": "Demon",
 			"slug": "demon",
 			"author": "HANCORE-linux",
 			"url": "https://github.com/HANCORE-linux/omarchy-demon-theme",
 			"image": "themes/community/demon-3e678d0e.webp"
+		},
+		{
+			"name": "DHV Magellan",
+			"slug": "dhv-magellan",
+			"author": "tami1A84",
+			"url": "https://github.com/tami1A84/omarchy-dhv-magellan-theme",
+			"image": "themes/community/dhv-magellan-128791e2.webp"
 		},
 		{
 			"name": "Dos Moos",
@@ -296,11 +415,25 @@
 			"image": "themes/community/dracula-839597d8.webp"
 		},
 		{
+			"name": "Dream Bureaucracy",
+			"slug": "dream-bureaucracy",
+			"author": "leaflessbranch",
+			"url": "https://github.com/leaflessbranch/omarchy-dream-bureaucracy-theme",
+			"image": "themes/community/dream-bureaucracy-4f1bc528.webp"
+		},
+		{
 			"name": "Eldritch",
 			"slug": "omarchy",
 			"author": "eldritch-theme",
 			"url": "https://github.com/eldritch-theme/omarchy",
 			"image": "themes/community/eldritch-cc118773.webp"
+		},
+		{
+			"name": "Eva 01",
+			"slug": "eva-01",
+			"author": "ql1max",
+			"url": "https://github.com/ql1max/omarchy-eva-01",
+			"image": "themes/community/eva-01-de0cf8dd.webp"
 		},
 		{
 			"name": "Event Horizon",
@@ -317,11 +450,25 @@
 			"image": "themes/community/evergarden-d1310a90.webp"
 		},
 		{
+			"name": "Farbenlehre",
+			"slug": "farbenlehre",
+			"author": "thepixelgardener-create",
+			"url": "https://github.com/thepixelgardener-create/omarchy-farbenlehre-theme",
+			"image": "themes/community/farbenlehre-50f2ae44.webp"
+		},
+		{
 			"name": "Felix",
 			"slug": "felix",
 			"author": "TyRichards",
 			"url": "https://github.com/TyRichards/omarchy-felix-theme",
 			"image": "themes/community/felix-a4cb43a3.webp"
+		},
+		{
+			"name": "Fireplace",
+			"slug": "fireplace",
+			"author": "sspaeti",
+			"url": "https://github.com/sspaeti/omarchy-fireplace-theme",
+			"image": "themes/community/fireplace-2aeb78cf.webp"
 		},
 		{
 			"name": "Fireside",
@@ -350,6 +497,13 @@
 			"author": "abhijeet-swami",
 			"url": "https://github.com/abhijeet-swami/omarchy-forest-green-theme",
 			"image": "themes/community/forest-green-b75badd6.webp"
+		},
+		{
+			"name": "Forest Night",
+			"slug": "forest-night",
+			"author": "ForrestKnight",
+			"url": "https://github.com/ForrestKnight/omarchy-forest-night-theme",
+			"image": "themes/community/forest-night-feb6e835.webp"
 		},
 		{
 			"name": "Frost",
@@ -394,6 +548,13 @@
 			"image": "themes/community/ghost-pastel-2093ce8a.webp"
 		},
 		{
+			"name": "Ghostwire",
+			"slug": "ghostwire",
+			"author": "vispobish01-netizen",
+			"url": "https://github.com/vispobish01-netizen/omarchy-ghostwire-theme",
+			"image": "themes/community/ghostwire-15bda937.webp"
+		},
+		{
 			"name": "Gold Rush",
 			"slug": "gold-rush",
 			"author": "tahayvr",
@@ -406,6 +567,13 @@
 			"author": "atif-1402",
 			"url": "https://github.com/atif-1402/omarchy-golden-brown-theme",
 			"image": "themes/community/golden-brown-1c0aecf3.webp"
+		},
+		{
+			"name": "Golden Gate",
+			"slug": "golden-gate",
+			"author": "JeoCrypto",
+			"url": "https://github.com/JeoCrypto/omarchy-golden-gate-theme",
+			"image": "themes/community/golden-gate-b10b4be5.webp"
 		},
 		{
 			"name": "Greek Noir",
@@ -443,6 +611,13 @@
 			"image": "themes/community/gruvu-ac31c14b.webp"
 		},
 		{
+			"name": "GTA6",
+			"slug": "gta6",
+			"author": "debpalash",
+			"url": "https://github.com/debpalash/omarchy-gta6-theme",
+			"image": "themes/community/gta6-23755f43.webp"
+		},
+		{
 			"name": "Harbor",
 			"slug": "harbor",
 			"author": "HANCORE-linux",
@@ -457,11 +632,25 @@
 			"image": "themes/community/harbor-dark-7afa227e.webp"
 		},
 		{
+			"name": "Hearthgrove",
+			"slug": "hearthgrove",
+			"author": "randallyash",
+			"url": "https://github.com/randallyash/omarchy-hearthgrove-theme",
+			"image": "themes/community/hearthgrove-3cb40de8.webp"
+		},
+		{
 			"name": "Hermarchy",
 			"slug": "hermarchy",
 			"author": "archer-clawbot",
 			"url": "https://github.com/archer-clawbot/omarchy-hermarchy-theme",
 			"image": "themes/community/hermarchy-1e9a1b14.webp"
+		},
+		{
+			"name": "Hermes Blue",
+			"slug": "hermes-blue",
+			"author": "bryanperdana",
+			"url": "https://github.com/bryanperdana/omarchy-hermes-blue-theme",
+			"image": "themes/community/hermes-blue-5bc6d179.webp"
 		},
 		{
 			"name": "Hinterlands",
@@ -478,11 +667,25 @@
 			"image": "themes/community/infernium-36586fe0.webp"
 		},
 		{
+			"name": "Ingolstadt 1792",
+			"slug": "ingolstadt-1792",
+			"author": "nathankramm",
+			"url": "https://github.com/nathankramm/omarchy-ingolstadt-1792-theme",
+			"image": "themes/community/ingolstadt-1792-703eea99.webp"
+		},
+		{
 			"name": "Inky Pinky",
 			"slug": "inkypinky",
 			"author": "HANCORE-linux",
 			"url": "https://github.com/HANCORE-linux/omarchy-inkypinky-theme",
 			"image": "themes/community/inky-pinky-09682ff8.webp"
+		},
+		{
+			"name": "Itachi",
+			"slug": "itachi",
+			"author": "ciancomerford21-spec",
+			"url": "https://github.com/ciancomerford21-spec/omarchy-itachi-theme",
+			"image": "themes/community/itachi-e72eb1d3.webp"
 		},
 		{
 			"name": "Japan Night",
@@ -513,6 +716,13 @@
 			"image": "themes/community/lawson-night-8282a61e.webp"
 		},
 		{
+			"name": "Living Ink",
+			"slug": "living-ink",
+			"author": "leaflessbranch",
+			"url": "https://github.com/leaflessbranch/omarchy-living-ink-theme",
+			"image": "themes/community/living-ink-33edc44c.webp"
+		},
+		{
 			"name": "Map Quest",
 			"slug": "mapquest",
 			"author": "ItsABigIgloo",
@@ -541,6 +751,13 @@
 			"image": "themes/community/mechanoonna-d7abf800.webp"
 		},
 		{
+			"name": "Metal Garurumon",
+			"slug": "metal-garurumon",
+			"author": "iamtiagomadeira",
+			"url": "https://github.com/iamtiagomadeira/omarchy-metal-garurumon-theme",
+			"image": "themes/community/metal-garurumon-bdee346e.webp"
+		},
+		{
 			"name": "Midnight",
 			"slug": "midnight",
 			"author": "JaxonWright",
@@ -562,6 +779,20 @@
 			"image": "themes/community/mini-jcw-7cedf365.webp"
 		},
 		{
+			"name": "Modus Operandi",
+			"slug": "modus-operandi",
+			"author": "codingquark",
+			"url": "https://github.com/codingquark/omarchy-modus-operandi-theme",
+			"image": "themes/community/modus-operandi-8d39b6ce.webp"
+		},
+		{
+			"name": "Modus Vivendi",
+			"slug": "modus-vivendi",
+			"author": "codingquark",
+			"url": "https://github.com/codingquark/omarchy-modus-vivendi-theme",
+			"image": "themes/community/modus-vivendi-966afb68.webp"
+		},
+		{
 			"name": "Monochrome",
 			"slug": "monochrome",
 			"author": "Swarnim114",
@@ -581,6 +812,13 @@
 			"author": "HANCORE-linux",
 			"url": "https://github.com/HANCORE-linux/omarchy-moodpeak-theme",
 			"image": "themes/community/moodpeak-66275c00.webp"
+		},
+		{
+			"name": "Multi-Million",
+			"slug": "multi-million",
+			"author": "jeremydixon22",
+			"url": "https://github.com/jeremydixon22/omarchy-multi-million-theme",
+			"image": "themes/community/multi-million-c62ffdb3.webp"
 		},
 		{
 			"name": "Nagai Poolside",
@@ -618,6 +856,13 @@
 			"image": "themes/community/neon-dusk-0e68d78a.webp"
 		},
 		{
+			"name": "Neon Fossil",
+			"slug": "neon-fossil",
+			"author": "leaflessbranch",
+			"url": "https://github.com/leaflessbranch/omarchy-neon-fossil-theme",
+			"image": "themes/community/neon-fossil-334ee4a0.webp"
+		},
+		{
 			"name": "Neovoid",
 			"slug": "neovoid",
 			"author": "RiO7MAKK3R",
@@ -653,6 +898,13 @@
 			"image": "themes/community/noir-5b904bb5.webp"
 		},
 		{
+			"name": "Noir Dawn",
+			"slug": "noir-dawn",
+			"author": "tahadx",
+			"url": "https://github.com/tahadx/omarchy-noir-dawn-theme",
+			"image": "themes/community/noir-dawn-f9a54753.webp"
+		},
+		{
 			"name": "Nujabes",
 			"slug": "nujabes",
 			"author": "HalmyLyseas",
@@ -679,6 +931,13 @@
 			"author": "brianblakely",
 			"url": "https://github.com/brianblakely/omarchy-omaled-theme",
 			"image": "themes/community/omaled-51912ab4.webp"
+		},
+		{
+			"name": "Omatrix",
+			"slug": "omatrix",
+			"author": "0x1ocean",
+			"url": "https://github.com/0x1ocean/omarchy-omatrix-theme",
+			"image": "themes/community/omatrix-b90708e7.webp"
 		},
 		{
 			"name": "One Dark",
@@ -723,6 +982,13 @@
 			"image": "themes/community/pandora-b4f724da.webp"
 		},
 		{
+			"name": "Pathos",
+			"slug": "pathos",
+			"author": "Haflier",
+			"url": "https://github.com/Haflier/omarchy-pathos-theme",
+			"image": "themes/community/pathos-55325fff.webp"
+		},
+		{
 			"name": "Periphery",
 			"slug": "periphery",
 			"author": "r-bart",
@@ -742,6 +1008,20 @@
 			"author": "ITSZXY",
 			"url": "https://github.com/ITSZXY/pink-blood-omarchy-theme",
 			"image": "themes/community/pink-blood-b5ef2792.webp"
+		},
+		{
+			"name": "Pomarchy Escuro",
+			"slug": "pomarchy-escuro",
+			"author": "BrunooMoniz",
+			"url": "https://github.com/BrunooMoniz/omarchy-pomarchy-escuro-theme",
+			"image": "themes/community/pomarchy-escuro-9779587c.webp"
+		},
+		{
+			"name": "Pripyat",
+			"slug": "pripyat",
+			"author": "nibra180",
+			"url": "https://github.com/nibra180/omarchy-pripyat-theme",
+			"image": "themes/community/pripyat-a30a6e1f.webp"
 		},
 		{
 			"name": "Pulsar",
@@ -765,11 +1045,25 @@
 			"image": "themes/community/purplewave-ba6ba267.webp"
 		},
 		{
+			"name": "Q2DM1",
+			"slug": "q2dm1",
+			"author": "TheLinuxITGuy",
+			"url": "https://github.com/TheLinuxITGuy/omarchy-q2dm1-theme",
+			"image": "themes/community/q2dm1-a512db49.webp"
+		},
+		{
 			"name": "Quattrocento Light",
 			"slug": "quattrocento-light",
 			"author": "r-bart",
 			"url": "https://github.com/r-bart/omarchy-quattrocento-light-theme",
 			"image": "themes/community/quattrocento-light-1361ad50.webp"
+		},
+		{
+			"name": "Quicksilver",
+			"slug": "quicksilver",
+			"author": "Ahmed-Sinkeat",
+			"url": "https://github.com/Ahmed-Sinkeat/omarchy-quicksilver-theme",
+			"image": "themes/community/quicksilver-76400c05.webp"
 		},
 		{
 			"name": "Rainy Night",
@@ -793,6 +1087,13 @@
 			"image": "themes/community/red-pill-2e01f9e6.webp"
 		},
 		{
+			"name": "Retro Bloom",
+			"slug": "retro-bloom",
+			"author": "heyssh",
+			"url": "https://github.com/heyssh/omarchy-retro-bloom-theme",
+			"image": "themes/community/retro-bloom-7dbcea21.webp"
+		},
+		{
 			"name": "RetroPC",
 			"slug": "retropc",
 			"author": "rondilley",
@@ -805,6 +1106,13 @@
 			"author": "brokkoli71",
 			"url": "https://github.com/brokkoli71/omarchy-ristretto-light-theme",
 			"image": "themes/community/ristretto-light-732b43d1.webp"
+		},
+		{
+			"name": "Roadster Dark",
+			"slug": "roadster-dark",
+			"author": "IM0001GT",
+			"url": "https://github.com/IM0001GT/omarchy-roadster-dark-theme",
+			"image": "themes/community/roadster-dark-bff681c2.webp"
 		},
 		{
 			"name": "RobZee84",
@@ -863,6 +1171,13 @@
 			"image": "themes/community/sakura-mochi-f1be86ed.webp"
 		},
 		{
+			"name": "Santa Fe",
+			"slug": "santa-fe",
+			"author": "majesticio",
+			"url": "https://github.com/majesticio/omarchy-santa-fe-theme",
+			"image": "themes/community/santa-fe-7b2e7e6d.webp"
+		},
+		{
 			"name": "Sapphire",
 			"slug": "sapphire",
 			"author": "HANCORE-linux",
@@ -870,11 +1185,25 @@
 			"image": "themes/community/sapphire-eca3092b.webp"
 		},
 		{
+			"name": "Säule",
+			"slug": "saule",
+			"author": "ElijahL",
+			"url": "https://github.com/ElijahL/omarchy-saule-theme",
+			"image": "themes/community/saule-91608695.webp"
+		},
+		{
 			"name": "Shades of Jade",
 			"slug": "shadesofjade",
 			"author": "HANCORE-linux",
 			"url": "https://github.com/HANCORE-linux/omarchy-shadesofjade-theme",
 			"image": "themes/community/shades-of-jade-e285ce8b.webp"
+		},
+		{
+			"name": "Silver Phantom",
+			"slug": "silver-phantom",
+			"author": "arsh240311",
+			"url": "https://github.com/arsh240311/omarchy-silver-phantom",
+			"image": "themes/community/silver-phantom-280d331e.webp"
 		},
 		{
 			"name": "Singularity",
@@ -896,6 +1225,13 @@
 			"author": "ankur311sudo",
 			"url": "https://github.com/ankur311sudo/snow_black",
 			"image": "themes/community/snow-black-dcdf6bf4.webp"
+		},
+		{
+			"name": "Solar Relic",
+			"slug": "solar-relic",
+			"author": "leaflessbranch",
+			"url": "https://github.com/leaflessbranch/omarchy-solar-relic-theme",
+			"image": "themes/community/solar-relic-0a679f27.webp"
 		},
 		{
 			"name": "Solarized",
@@ -926,6 +1262,13 @@
 			"image": "themes/community/space-monkey-0ee03184.webp"
 		},
 		{
+			"name": "Spectrum",
+			"slug": "spectrum",
+			"author": "WhiskeyTangoFussell",
+			"url": "https://github.com/WhiskeyTangoFussell/omarchy-spectrum-theme",
+			"image": "themes/community/spectrum-401c5224.webp"
+		},
+		{
 			"name": "Spring",
 			"slug": "spring",
 			"author": "SirJul1337",
@@ -945,6 +1288,13 @@
 			"author": "r-bart",
 			"url": "https://github.com/r-bart/omarchy-starsend-theme",
 			"image": "themes/community/starsend-944145c6.webp"
+		},
+		{
+			"name": "StIcKeR bOmArChY",
+			"slug": "sticker-bomarchy",
+			"author": "hammwl55-creator",
+			"url": "https://github.com/hammwl55-creator/omarchy-sticker-bomarchy-theme",
+			"image": "themes/community/sticker-bomarchy-a1e52fea.webp"
 		},
 		{
 			"name": "Sunset",
@@ -968,6 +1318,13 @@
 			"image": "themes/community/super-game-bro-75503814.webp"
 		},
 		{
+			"name": "Synctax",
+			"slug": "synctax",
+			"author": "pxllbt",
+			"url": "https://github.com/pxllbt/synctax",
+			"image": "themes/community/synctax-d826890f.webp"
+		},
+		{
 			"name": "Synthwave '84",
 			"slug": "synthwave84",
 			"author": "omacom-io",
@@ -982,6 +1339,13 @@
 			"image": "themes/community/temerald-6ffb7137.webp"
 		},
 		{
+			"name": "Terminator",
+			"slug": "terminator",
+			"author": "benwillems",
+			"url": "https://github.com/benwillems/omarchy-terminator-theme",
+			"image": "themes/community/terminator-9e8177ce.webp"
+		},
+		{
 			"name": "Terminus",
 			"slug": "terminus",
 			"author": "r-bart",
@@ -994,6 +1358,34 @@
 			"author": "HANCORE-linux",
 			"url": "https://github.com/HANCORE-linux/omarchy-thegreek-theme",
 			"image": "themes/community/the-greek-e10d5420.webp"
+		},
+		{
+			"name": "The Impossible Hotel",
+			"slug": "the-impossible-hotel",
+			"author": "leaflessbranch",
+			"url": "https://github.com/leaflessbranch/omarchy-the-impossible-hotel-theme",
+			"image": "themes/community/the-impossible-hotel-a359d093.webp"
+		},
+		{
+			"name": "The Odyssey",
+			"slug": "the-odyssey",
+			"author": "Nirmal314",
+			"url": "https://github.com/Nirmal314/omarchy-the-odyssey-theme",
+			"image": "themes/community/the-odyssey-f25e1710.webp"
+		},
+		{
+			"name": "TheMatrix",
+			"slug": "the-matrix",
+			"author": "CerealThriller",
+			"url": "https://github.com/CerealThriller/omarchy-the-matrix-theme",
+			"image": "themes/community/thematrix-c4299a39.webp"
+		},
+		{
+			"name": "Tokyo Day",
+			"slug": "tokyo-day",
+			"author": "lexeko",
+			"url": "https://github.com/lexeko/omarchy-tokyo-day-theme",
+			"image": "themes/community/tokyo-day-a10f3021.webp"
 		},
 		{
 			"name": "Tokyo Night OLED",
@@ -1015,6 +1407,20 @@
 			"author": "leonardobetti",
 			"url": "https://github.com/leonardobetti/omarchy-tycho",
 			"image": "themes/community/tycho-fbd0b9ab.webp"
+		},
+		{
+			"name": "Unit-EVA-001",
+			"slug": "unit-eva-001",
+			"author": "mmilei",
+			"url": "https://github.com/mmilei/omarchy-unit-eva-001-theme",
+			"image": "themes/community/unit-eva-001-6bfba5be.webp"
+		},
+		{
+			"name": "Vague",
+			"slug": "vague",
+			"author": "ManogyaDahal",
+			"url": "https://github.com/ManogyaDahal/omarchy-vague-theme",
+			"image": "themes/community/vague-88dfe6ff.webp"
 		},
 		{
 			"name": "Van Gogh",
@@ -1057,6 +1463,13 @@
 			"author": "tahayvr",
 			"url": "https://github.com/tahayvr/omarchy-vhs80-theme",
 			"image": "themes/community/vhs-80-c8243e1a.webp"
+		},
+		{
+			"name": "Virginia Tech",
+			"slug": "virginia-tech",
+			"author": "ekholme",
+			"url": "https://github.com/ekholme/omarchy-virginia-tech-theme",
+			"image": "themes/community/virginia-tech-6dde3b29.webp"
 		},
 		{
 			"name": "Void",
@@ -1106,6 +1519,13 @@
 			"author": "chipkoziara",
 			"url": "https://github.com/chipkoziara/omarchy-winslow-theme",
 			"image": "themes/community/winslow-15c5d25c.webp"
+		},
+		{
+			"name": "Xenobotany Lab No. 7",
+			"slug": "xenobotany-lab-no-7",
+			"author": "leaflessbranch",
+			"url": "https://github.com/leaflessbranch/omarchy-xenobotany-lab-no-7-theme",
+			"image": "themes/community/xenobotany-lab-no-7-1a88b15e.webp"
 		}
 	]
 }
