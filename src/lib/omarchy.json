@@ -1,13 +1,14 @@
 {
 	"repo": "basecamp/omarchy",
-	"ref": "v4.0.6",
-	"version": "4.0.6",
+	"ref": "v4.5.0",
+	"version": "4.5.0",
 	"packages": {
 		"base": [
 			"aether",
 			"alsa-utils",
 			"asdcontrol",
 			"avahi",
+			"base-devel",
 			"bash-completion",
 			"bat",
 			"bluez",
@@ -17,18 +18,17 @@
 			"brightnessctl",
 			"btop",
 			"chromium",
-			"clang",
 			"cliamp",
 			"cups",
 			"cups-filters",
 			"cups-pk-helper",
 			"ddcutil",
+			"disktree-bin",
 			"docker",
 			"docker-buildx",
 			"docker-compose",
 			"dosfstools",
 			"dotnet-runtime",
-			"dua-cli",
 			"evince",
 			"exfatprogs",
 			"expac",
@@ -36,14 +36,21 @@
 			"fakeroot",
 			"fastfetch",
 			"fcitx5",
+			"fcitx5-chewing",
+			"fcitx5-chinese-addons",
 			"fcitx5-gtk",
+			"fcitx5-hangul",
+			"fcitx5-mozc",
 			"fcitx5-qt",
+			"fcitx5-table-extra",
 			"fd",
+			"ffmpeg",
 			"ffmpegthumbnailer",
 			"fontconfig",
 			"foot",
 			"fzf",
 			"git",
+			"gliff",
 			"gnome-disk-utility",
 			"gnome-keyring",
 			"gnome-themes-extra",
@@ -54,6 +61,7 @@
 			"gvfs-nfs",
 			"gvfs-smb",
 			"herdr",
+			"hype",
 			"hyprland",
 			"hyprland-guiutils",
 			"hyprland-preview-share-picker",
@@ -65,22 +73,20 @@
 			"inotify-tools",
 			"inxi",
 			"jq",
-			"kdenlive",
 			"kernel-modules-hook",
-			"lazydocker",
 			"lazygit",
 			"less",
 			"libreoffice-fresh",
 			"libsecret",
 			"libvips",
 			"libyaml",
-			"llvm",
 			"localsend",
 			"lua51",
 			"luarocks",
 			"man-db",
 			"mariadb-libs",
 			"mise-bin",
+			"monologue",
 			"moonlight-qt",
 			"mpv",
 			"mpv-mpris",
@@ -92,34 +98,42 @@
 			"noto-fonts-emoji",
 			"nss-mdns",
 			"nvim",
-			"obs-studio",
 			"obsidian",
 			"omacalc",
 			"omacut",
+			"omarchy-hyprland-titlebars",
 			"omarchy-nvim",
+			"omarchy-power-profiles-daemon",
+			"omasnap",
 			"omawrite",
+			"owe",
 			"pacman-contrib",
 			"pamixer",
 			"pinta",
 			"plocate",
 			"plymouth",
 			"postgresql-libs",
-			"power-profiles-daemon",
 			"python-gobject",
 			"python-poetry-core",
 			"qemu-user-static-binfmt",
 			"qrencode",
+			"qt6-base",
+			"qt6-declarative",
 			"qt6-imageformats",
+			"qt6-multimedia",
+			"qt6-svg",
+			"qt6-wayland",
 			"quickshell",
 			"ripgrep",
 			"ruby",
 			"sddm",
+			"signed",
 			"slurp",
 			"socat",
 			"starship",
+			"superwhisper-bin",
 			"sushi",
 			"system-config-printer",
-			"tensaku",
 			"tesseract",
 			"tesseract-data-eng",
 			"tldr",
@@ -136,6 +150,7 @@
 			"unzip",
 			"usage",
 			"uwsm",
+			"vi",
 			"whois",
 			"wireless-regdb",
 			"wireplumber",
@@ -145,7 +160,7 @@
 			"xdg-desktop-portal-gtk",
 			"xdg-desktop-portal-hyprland",
 			"xdg-terminal-exec",
-			"xournalpp",
+			"xorg-xsetroot",
 			"yaru-icon-theme",
 			"yay",
 			"yt-dlp",
@@ -155,6 +170,7 @@
 		"other": [
 			"apple-bcm-firmware-fetcher",
 			"apple-t2-audio-config",
+			"asus-proart-p14-speaker-firmware",
 			"asusctl",
 			"autoconf-archive",
 			"base",
@@ -162,6 +178,7 @@
 			"broadcom-wl-dkms",
 			"btrfs-progs",
 			"dell-xps-touchpad-haptics",
+			"dell-xps13-sidecar-amps",
 			"dkms",
 			"egl-wayland",
 			"gst-plugin-pipewire",
@@ -195,6 +212,7 @@
 			"pipewire",
 			"pipewire-alsa",
 			"pipewire-jack",
+			"pipewire-libcamera",
 			"pipewire-pulse",
 			"qmk-hid",
 			"qt6-wayland",
@@ -203,13 +221,15 @@
 			"t2fanrd",
 			"thermald",
 			"tuxedo-drivers-nocompatcheck-dkms",
+			"v4l2-relayd",
+			"v4l2loopback-dkms",
+			"v4l2loopback-utils",
 			"vpl-gpu-rt",
 			"vulkan-asahi",
 			"vulkan-intel",
 			"vulkan-radeon",
 			"webp-pixbuf-loader",
 			"yay-debug",
-			"yt6801-dkms",
 			"zram-generator"
 		]
 	},
@@ -225,7 +245,7 @@
 			"cyan": "#94e2d5",
 			"blue": "#89b4fa",
 			"magenta": "#f5c2e7",
-			"preview": "themes/builtin/catppuccin-cf75f139.webp"
+			"preview": "themes/builtin/catppuccin-6aec71b1.webp"
 		},
 		"catppuccin-latte": {
 			"mode": "light",
@@ -238,7 +258,7 @@
 			"cyan": "#179299",
 			"blue": "#1e66f5",
 			"magenta": "#ea76cb",
-			"preview": "themes/builtin/catppuccin-latte-d3ef70e8.webp"
+			"preview": "themes/builtin/catppuccin-latte-34451314.webp"
 		},
 		"ethereal": {
 			"mode": "dark",
@@ -251,7 +271,7 @@
 			"cyan": "#a3bfd1",
 			"blue": "#7d82d9",
 			"magenta": "#c89dc1",
-			"preview": "themes/builtin/ethereal-b9b413cd.webp"
+			"preview": "themes/builtin/ethereal-82e32799.webp"
 		},
 		"everforest": {
 			"mode": "dark",
@@ -264,7 +284,7 @@
 			"cyan": "#83c092",
 			"blue": "#7fbbb3",
 			"magenta": "#d699b6",
-			"preview": "themes/builtin/everforest-f328fa5b.webp"
+			"preview": "themes/builtin/everforest-8dd1112d.webp"
 		},
 		"flexoki-light": {
 			"mode": "light",
@@ -277,7 +297,7 @@
 			"cyan": "#3aa99f",
 			"blue": "#205ea6",
 			"magenta": "#ce5d97",
-			"preview": "themes/builtin/flexoki-light-3a350a25.webp"
+			"preview": "themes/builtin/flexoki-light-fd26e903.webp"
 		},
 		"gruvbox": {
 			"mode": "dark",
@@ -290,7 +310,7 @@
 			"cyan": "#89b482",
 			"blue": "#7daea3",
 			"magenta": "#d3869b",
-			"preview": "themes/builtin/gruvbox-1287fa25.webp"
+			"preview": "themes/builtin/gruvbox-b58c6105.webp"
 		},
 		"hackerman": {
 			"mode": "dark",
@@ -303,7 +323,20 @@
 			"cyan": "#7cf8f7",
 			"blue": "#829dd4",
 			"magenta": "#86a7df",
-			"preview": "themes/builtin/hackerman-2d4c0c34.webp"
+			"preview": "themes/builtin/hackerman-cd9179bc.webp"
+		},
+		"jade-horse": {
+			"mode": "dark",
+			"background": "#142620",
+			"foreground": "#dfede5",
+			"accent": "#8bcbb1",
+			"red": "#d88d91",
+			"yellow": "#c5cc91",
+			"green": "#8bcbb1",
+			"cyan": "#86c7c5",
+			"blue": "#96b7d0",
+			"magenta": "#b7a1c8",
+			"preview": "themes/builtin/jade-horse-af3c19d8.webp"
 		},
 		"kanagawa": {
 			"mode": "dark",
@@ -316,7 +349,7 @@
 			"cyan": "#6a9589",
 			"blue": "#7e9cd8",
 			"magenta": "#957fb8",
-			"preview": "themes/builtin/kanagawa-67b1ac15.webp"
+			"preview": "themes/builtin/kanagawa-15da0d3d.webp"
 		},
 		"last-horizon": {
 			"mode": "dark",
@@ -329,7 +362,7 @@
 			"cyan": "#a5a0b6",
 			"blue": "#b59790",
 			"magenta": "#c4d8e2",
-			"preview": "themes/builtin/last-horizon-cffffd55.webp"
+			"preview": "themes/builtin/last-horizon-f3685548.webp"
 		},
 		"lumon": {
 			"mode": "dark",
@@ -342,7 +375,7 @@
 			"cyan": "#b4e4f6",
 			"blue": "#6fb8e3",
 			"magenta": "#8bc9eb",
-			"preview": "themes/builtin/lumon-9a87f6dd.webp"
+			"preview": "themes/builtin/lumon-24c4d2c5.webp"
 		},
 		"lupine": {
 			"mode": "light",
@@ -355,7 +388,7 @@
 			"cyan": "#0c67de",
 			"blue": "#3264eb",
 			"magenta": "#8a4ad7",
-			"preview": "themes/builtin/lupine-9a4c52b8.webp"
+			"preview": "themes/builtin/lupine-4dfba628.webp"
 		},
 		"matte-black": {
 			"mode": "dark",
@@ -368,7 +401,7 @@
 			"cyan": "#bebebe",
 			"blue": "#e68e0d",
 			"magenta": "#d35f5f",
-			"preview": "themes/builtin/matte-black-ed9c7b47.webp"
+			"preview": "themes/builtin/matte-black-92ed90b7.webp"
 		},
 		"miasma": {
 			"mode": "dark",
@@ -381,7 +414,7 @@
 			"cyan": "#c9a554",
 			"blue": "#78824b",
 			"magenta": "#bb7744",
-			"preview": "themes/builtin/miasma-e080d82a.webp"
+			"preview": "themes/builtin/miasma-28d93d82.webp"
 		},
 		"nord": {
 			"mode": "dark",
@@ -394,20 +427,7 @@
 			"cyan": "#88c0d0",
 			"blue": "#81a1c1",
 			"magenta": "#b48ead",
-			"preview": "themes/builtin/nord-57d50351.webp"
-		},
-		"osaka-jade": {
-			"mode": "dark",
-			"background": "#111c18",
-			"foreground": "#c1c497",
-			"accent": "#509475",
-			"red": "#ff5345",
-			"yellow": "#459451",
-			"green": "#549e6a",
-			"cyan": "#2dd5b7",
-			"blue": "#509475",
-			"magenta": "#d2689c",
-			"preview": "themes/builtin/osaka-jade-c1fe99f7.webp"
+			"preview": "themes/builtin/nord-7c6ec3da.webp"
 		},
 		"retro-82": {
 			"mode": "dark",
@@ -420,7 +440,7 @@
 			"cyan": "#8cbfb8",
 			"blue": "#3f8f8a",
 			"magenta": "#3f8f8a",
-			"preview": "themes/builtin/retro-82-328ae9f0.webp"
+			"preview": "themes/builtin/retro-82-368797cd.webp"
 		},
 		"ristretto": {
 			"mode": "dark",
@@ -433,7 +453,7 @@
 			"cyan": "#85dacc",
 			"blue": "#f38d70",
 			"magenta": "#a8a9eb",
-			"preview": "themes/builtin/ristretto-978b80fb.webp"
+			"preview": "themes/builtin/ristretto-2c72e161.webp"
 		},
 		"rose-pine": {
 			"mode": "light",
@@ -446,7 +466,7 @@
 			"cyan": "#d7827e",
 			"blue": "#56949f",
 			"magenta": "#907aa9",
-			"preview": "themes/builtin/rose-pine-e5fa45a8.webp"
+			"preview": "themes/builtin/rose-pine-adb58f2a.webp"
 		},
 		"solitude": {
 			"mode": "dark",
@@ -459,7 +479,20 @@
 			"cyan": "#707070",
 			"blue": "#798186",
 			"magenta": "#aeaeae",
-			"preview": "themes/builtin/solitude-010c4448.webp"
+			"preview": "themes/builtin/solitude-6daee114.webp"
+		},
+		"starship": {
+			"mode": "dark",
+			"background": "#1c1c1e",
+			"foreground": "#f5f5f7",
+			"accent": "#ff9f0a",
+			"red": "#ff5f4a",
+			"yellow": "#ffc27a",
+			"green": "#ff9f0a",
+			"cyan": "#a6dcef",
+			"blue": "#8fb8de",
+			"magenta": "#ff8fa3",
+			"preview": "themes/builtin/starship-934143f1.webp"
 		},
 		"tokyo-night": {
 			"mode": "dark",
@@ -472,7 +505,7 @@
 			"cyan": "#449dab",
 			"blue": "#7aa2f7",
 			"magenta": "#ad8ee6",
-			"preview": "themes/builtin/tokyo-night-8f5f7e3b.webp"
+			"preview": "themes/builtin/tokyo-night-9afd06ae.webp"
 		},
 		"vantablack": {
 			"mode": "dark",
@@ -485,7 +518,7 @@
 			"cyan": "#b0b0b0",
 			"blue": "#8d8d8d",
 			"magenta": "#9b9b9b",
-			"preview": "themes/builtin/vantablack-e6a3a72e.webp"
+			"preview": "themes/builtin/vantablack-623a5310.webp"
 		},
 		"white": {
 			"mode": "light",
@@ -498,7 +531,7 @@
 			"cyan": "#3e3e3e",
 			"blue": "#1a1a1a",
 			"magenta": "#2e2e2e",
-			"preview": "themes/builtin/white-597b3c41.webp"
+			"preview": "themes/builtin/white-5cb167cd.webp"
 		}
 	},
 	"browsers": [
@@ -613,16 +646,21 @@
 	],
 	"ai": [
 		{
+			"id": "amp",
+			"label": "Amp Desktop",
+			"install": "pkg add amp-desktop-bin"
+		},
+		{
 			"id": "chatgpt",
 			"label": "ChatGPT Desktop",
 			"install": "install ai chatgpt",
 			"summary": "Install the ChatGPT desktop app"
 		},
 		{
-			"id": "dictation",
-			"label": "Dictation",
-			"install": "voxtype install",
-			"summary": "Install and configure Voxtype dictation"
+			"id": "claude",
+			"label": "Claude Desktop",
+			"install": "install ai claude",
+			"summary": "Install the Claude desktop app"
 		},
 		{
 			"id": "grok-bot",
@@ -630,21 +668,15 @@
 			"install": "pkg add grok-bot"
 		},
 		{
-			"id": "lm-studio",
-			"label": "LM Studio",
-			"install": "pkg add lmstudio-bin"
-		},
-		{
-			"id": "t3-code",
-			"label": "T3 Code",
-			"install": "install ai t3 code",
-			"summary": "Install T3 Code and point it at the Omarchy palette"
-		},
-		{
 			"id": "hermes",
 			"label": "Hermes Desktop",
 			"install": "install ai hermes",
 			"summary": "Install the Hermes desktop app"
+		},
+		{
+			"id": "lm-studio",
+			"label": "LM Studio",
+			"install": "pkg add lmstudio-bin"
 		},
 		{
 			"id": "openclaw",
@@ -656,6 +688,12 @@
 			"id": "perplexity",
 			"label": "Perplexity",
 			"install": "pkg add perplexity"
+		},
+		{
+			"id": "t3-code",
+			"label": "T3 Code",
+			"install": "install ai t3 code",
+			"summary": "Install T3 Code and point it at the Omarchy palette"
 		}
 	],
 	"gaming": [
