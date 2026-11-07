@@ -422,6 +422,13 @@
 			"image": "themes/community/dream-bureaucracy-4f1bc528.webp"
 		},
 		{
+			"name": "Dream of the Red Chamber",
+			"slug": "dream-of-the-red-chamber",
+			"author": "beijingrong",
+			"url": "https://github.com/beijingrong/omarchy-dream-of-the-red-chamber-theme",
+			"image": "themes/community/dream-of-the-red-chamber-c467850e.webp"
+		},
+		{
 			"name": "Eldritch",
 			"slug": "omarchy",
 			"author": "eldritch-theme",
