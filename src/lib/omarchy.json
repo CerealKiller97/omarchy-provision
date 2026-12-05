@@ -1,9 +1,10 @@
 {
 	"repo": "basecamp/omarchy",
-	"ref": "v4.5.0",
-	"version": "4.5.0",
+	"ref": "v4.6.0",
+	"version": "4.6.0",
 	"packages": {
 		"base": [
+			"adwaita-cursors",
 			"aether",
 			"alsa-utils",
 			"asdcontrol",
@@ -17,8 +18,9 @@
 			"bolt",
 			"brightnessctl",
 			"btop",
-			"chromium",
 			"cliamp",
+			"cmake",
+			"crun",
 			"cups",
 			"cups-filters",
 			"cups-pk-helper",
@@ -29,11 +31,11 @@
 			"docker-compose",
 			"dosfstools",
 			"dotnet-runtime",
-			"evince",
 			"exfatprogs",
 			"expac",
 			"eza",
 			"fakeroot",
+			"fantasi",
 			"fastfetch",
 			"fcitx5",
 			"fcitx5-chewing",
@@ -46,15 +48,20 @@
 			"fd",
 			"ffmpeg",
 			"ffmpegthumbnailer",
+			"flowtunes",
+			"folio",
 			"fontconfig",
 			"foot",
 			"fzf",
+			"ghostscript",
 			"git",
 			"gliff",
 			"gnome-disk-utility",
 			"gnome-keyring",
 			"gnome-themes-extra",
+			"google-chrome",
 			"gpu-screen-recorder",
+			"greetd",
 			"grim",
 			"gum",
 			"gvfs-mtp",
@@ -68,12 +75,12 @@
 			"hyprpicker",
 			"hyprsunset",
 			"imagemagick",
-			"imv",
 			"inetutils",
 			"inotify-tools",
 			"inxi",
 			"jq",
 			"kernel-modules-hook",
+			"kmscon",
 			"lazygit",
 			"less",
 			"libreoffice-fresh",
@@ -84,34 +91,42 @@
 			"lua51",
 			"luarocks",
 			"man-db",
+			"maplemono-nf-cn-basic",
 			"mariadb-libs",
 			"mise-bin",
 			"monologue",
-			"moonlight-qt",
-			"mpv",
-			"mpv-mpris",
-			"nautilus",
-			"nautilus-python",
 			"networkmanager",
+			"nodejs",
 			"noto-fonts",
-			"noto-fonts-cjk",
+			"noto-fonts-cjk-vf",
 			"noto-fonts-emoji",
 			"nss-mdns",
 			"nvim",
 			"obsidian",
 			"omacalc",
 			"omacut",
+			"omarchy-boot-secure",
 			"omarchy-hyprland-titlebars",
+			"omarchy-local-ai",
 			"omarchy-nvim",
 			"omarchy-power-profiles-daemon",
+			"omarchy-screensaver",
+			"omarchy-themes-intros",
+			"omarchy-themes-loops",
 			"omasnap",
+			"omaview",
 			"omawrite",
 			"owe",
 			"pacman-contrib",
 			"pamixer",
+			"papers",
+			"pi-coding-agent",
 			"pinta",
+			"plain",
+			"playwright-cli",
 			"plocate",
 			"plymouth",
+			"podman",
 			"postgresql-libs",
 			"python-gobject",
 			"python-poetry-core",
@@ -123,117 +138,117 @@
 			"qt6-multimedia",
 			"qt6-svg",
 			"qt6-wayland",
+			"qtengine",
 			"quickshell",
 			"ripgrep",
+			"rtkit",
 			"ruby",
-			"sddm",
+			"seatd",
 			"signed",
 			"slurp",
 			"socat",
 			"starship",
 			"superwhisper-bin",
-			"sushi",
+			"sway",
 			"system-config-printer",
+			"terminus-font",
 			"tesseract",
 			"tesseract-data-eng",
 			"tldr",
 			"tmux",
 			"tobi-try",
 			"tree-sitter-cli",
-			"ttf-ia-writer",
 			"ttf-jetbrains-mono-nerd-basic",
 			"ttfx",
 			"tzupdate",
-			"udiskie",
+			"udisks2",
 			"ufw",
 			"ufw-docker",
 			"unzip",
 			"usage",
+			"uv",
 			"uwsm",
 			"vi",
 			"whois",
 			"wireless-regdb",
 			"wireplumber",
 			"wl-clipboard",
+			"wlroots0.20",
 			"woff2-font-awesome",
 			"wtype",
 			"xdg-desktop-portal-gtk",
 			"xdg-desktop-portal-hyprland",
 			"xdg-terminal-exec",
-			"xorg-xsetroot",
-			"yaru-icon-theme",
+			"xdg-user-dirs",
+			"xorg-xrandr",
 			"yay",
 			"yt-dlp",
 			"zbar",
 			"zoxide"
 		],
 		"other": [
+			"amdsmi",
 			"apple-bcm-firmware-fetcher",
 			"apple-t2-audio-config",
-			"asus-proart-p14-speaker-firmware",
 			"asusctl",
-			"autoconf-archive",
-			"base",
-			"base-devel",
+			"ath12k-board-fallback",
 			"broadcom-wl-dkms",
-			"btrfs-progs",
 			"dell-xps-touchpad-haptics",
-			"dell-xps13-sidecar-amps",
-			"dkms",
-			"egl-wayland",
-			"gst-plugin-pipewire",
-			"gtk4-layer-shell",
+			"facetimehd-dkms",
+			"facetimehd-firmware-fetcher",
 			"intel-ipu7-camera",
+			"intel-ipu7-drivers-dkms",
 			"intel-lpmd",
 			"intel-media-driver",
-			"lib32-nvidia-580xx-utils",
-			"lib32-nvidia-utils",
-			"libpulse",
 			"libva-intel-driver",
 			"libva-nvidia-driver",
 			"libvpl",
-			"limine",
-			"limine-mkinitcpio-hook",
-			"limine-snapper-sync",
-			"linux-firmware",
-			"linux-firmware-cirrus-dx13260",
 			"linux-firmware-marvell",
-			"linux-omarchy",
-			"linux-omarchy-headers",
+			"linux-omarchy-ipu7",
+			"linux-omarchy-nvidia-580xx",
+			"linux-omarchy-nvidia-open",
+			"linux-omarchy-openrazer",
+			"linux-omarchy-v4l2loopback",
+			"linux-omarchy-xpadneo",
 			"linux-t2",
 			"linux-t2-headers",
 			"lsp-plugins-lv2",
 			"macbook12-spi-driver-dkms",
 			"nvidia-580xx-dkms",
 			"nvidia-580xx-utils",
-			"nvidia-dkms",
-			"nvidia-open-dkms",
+			"nvidia-container-toolkit",
 			"nvidia-utils",
-			"pipewire",
-			"pipewire-alsa",
-			"pipewire-jack",
+			"openrazer-driver",
 			"pipewire-libcamera",
-			"pipewire-pulse",
 			"qmk-hid",
-			"qt6-wayland",
-			"snapper",
+			"rocm-smi-lib",
+			"rocminfo",
 			"sof-firmware",
 			"t2fanrd",
 			"thermald",
-			"tuxedo-drivers-nocompatcheck-dkms",
 			"v4l2-relayd",
 			"v4l2loopback-dkms",
 			"v4l2loopback-utils",
 			"vpl-gpu-rt",
-			"vulkan-asahi",
 			"vulkan-intel",
 			"vulkan-radeon",
-			"webp-pixbuf-loader",
-			"yay-debug",
-			"zram-generator"
+			"xpadneo"
 		]
 	},
 	"themes": {
+		"anduril-bluechip": {
+			"mode": "dark",
+			"background": "#0a0b0c",
+			"foreground": "#d6d4cd",
+			"accent": "#3d7bff",
+			"red": "#d8414f",
+			"yellow": "#ba9f80",
+			"green": "#8fa67a",
+			"cyan": "#3fa9d6",
+			"blue": "#3d7bff",
+			"magenta": "#8f8fc4",
+			"preview": "themes/builtin/anduril-bluechip-55d14425.webp"
+		},
 		"catppuccin": {
 			"mode": "dark",
 			"background": "#1e1e2e",
@@ -538,7 +553,8 @@
 		{
 			"id": "chromium",
 			"label": "Chromium",
-			"preinstalled": true
+			"install": "install browser chromium",
+			"preinstalled": false
 		},
 		{
 			"id": "chrome",
@@ -575,6 +591,12 @@
 			"label": "Zen",
 			"install": "install browser zen",
 			"preinstalled": false
+		},
+		{
+			"id": "ladybird",
+			"label": "Ladybird",
+			"install": "install browser ladybird",
+			"preinstalled": false
 		}
 	],
 	"editors": [
@@ -586,7 +608,7 @@
 		},
 		{
 			"id": "cursor",
-			"label": "Cursor",
+			"label": "Grok Build",
 			"install": "pkg add cursor-bin"
 		},
 		{
@@ -646,51 +668,163 @@
 	],
 	"ai": [
 		{
-			"id": "amp",
+			"id": "desktop.amp",
 			"label": "Amp Desktop",
 			"install": "pkg add amp-desktop-bin"
 		},
 		{
-			"id": "chatgpt",
+			"id": "desktop.antigravity",
+			"label": "Antigravity Desktop",
+			"install": "pkg add antigravity"
+		},
+		{
+			"id": "desktop.chatgpt",
 			"label": "ChatGPT Desktop",
 			"install": "install ai chatgpt",
 			"summary": "Install the ChatGPT desktop app"
 		},
 		{
-			"id": "claude",
+			"id": "desktop.claude",
 			"label": "Claude Desktop",
 			"install": "install ai claude",
 			"summary": "Install the Claude desktop app"
 		},
 		{
-			"id": "grok-bot",
+			"id": "desktop.grok-bot",
 			"label": "Grok Bot",
 			"install": "pkg add grok-bot"
 		},
 		{
-			"id": "hermes",
+			"id": "desktop.herdr",
+			"label": "Herdr Desktop",
+			"install": "install ai herdr",
+			"summary": "Install the Herdr desktop app from its official installer"
+		},
+		{
+			"id": "desktop.hermes",
 			"label": "Hermes Desktop",
 			"install": "install ai hermes",
 			"summary": "Install the Hermes desktop app"
 		},
 		{
-			"id": "lm-studio",
+			"id": "desktop.lm-studio",
 			"label": "LM Studio",
 			"install": "pkg add lmstudio-bin"
 		},
 		{
-			"id": "openclaw",
+			"id": "cli.claude",
+			"label": "Claude Code",
+			"install": "install ai cli claude"
+		},
+		{
+			"id": "cli.codex",
+			"label": "Codex",
+			"install": "install ai cli codex"
+		},
+		{
+			"id": "cli.opencode",
+			"label": "OpenCode",
+			"install": "install ai cli opencode"
+		},
+		{
+			"id": "cli.amp",
+			"label": "Amp",
+			"install": "install ai cli amp"
+		},
+		{
+			"id": "cli.antigravity",
+			"label": "Antigravity",
+			"install": "install ai cli agy",
+			"summary": "Install Antigravity CLI and configure its defaults"
+		},
+		{
+			"id": "cli.copilot",
+			"label": "GitHub Copilot",
+			"install": "install ai cli copilot"
+		},
+		{
+			"id": "cli.crush",
+			"label": "Crush",
+			"install": "install ai cli crush"
+		},
+		{
+			"id": "cli.cursor",
+			"label": "Cursor CLI",
+			"install": "install ai cli cursor-agent"
+		},
+		{
+			"id": "cli.deepseek",
+			"label": "DeepSeek Harness",
+			"install": "install ai cli dsh"
+		},
+		{
+			"id": "cli.devin",
+			"label": "Devin",
+			"install": "install ai cli devin"
+		},
+		{
+			"id": "cli.freebuff",
+			"label": "Freebuff",
+			"install": "install ai cli freebuff"
+		},
+		{
+			"id": "cli.grok",
+			"label": "Grok Build",
+			"install": "install ai cli grok"
+		},
+		{
+			"id": "cli.kilo",
+			"label": "Kilo",
+			"install": "install ai cli kilo"
+		},
+		{
+			"id": "cli.kimi",
+			"label": "Kimi Code",
+			"install": "install ai cli kimi"
+		},
+		{
+			"id": "cli.minimax",
+			"label": "MiniMax Code",
+			"install": "install ai cli mcode"
+		},
+		{
+			"id": "cli.muse",
+			"label": "Muse Code",
+			"install": "install ai cli muse"
+		},
+		{
+			"id": "cli.oh-my-pi",
+			"label": "Oh My Pi",
+			"install": "install ai cli omp"
+		},
+		{
+			"id": "cli.ori",
+			"label": "Ori",
+			"install": "install ai cli ori"
+		},
+		{
+			"id": "cli.qwen",
+			"label": "Qwen Code",
+			"install": "install ai cli qwen"
+		},
+		{
+			"id": "desktop.openclaw",
 			"label": "OpenClaw",
 			"install": "install ai openclaw",
 			"summary": "Install the OpenClaw agent platform and its Control UI web app"
 		},
 		{
-			"id": "perplexity",
+			"id": "desktop.opencode",
+			"label": "OpenCode Desktop",
+			"install": "pkg add opencode-desktop"
+		},
+		{
+			"id": "desktop.perplexity",
 			"label": "Perplexity",
 			"install": "pkg add perplexity"
 		},
 		{
-			"id": "t3-code",
+			"id": "desktop.t3-code",
 			"label": "T3 Code",
 			"install": "install ai t3 code",
 			"summary": "Install T3 Code and point it at the Omarchy palette"
@@ -702,6 +836,12 @@
 			"label": "Steam",
 			"install": "install gaming steam",
 			"summary": "Install Steam and graphics drivers selected for this system"
+		},
+		{
+			"id": "epic",
+			"label": "Epic Games",
+			"install": "install gaming epic",
+			"summary": "Install the Epic Games Launcher with graphics drivers"
 		},
 		{
 			"id": "retroarch",
@@ -733,6 +873,11 @@
 			"summary": "Install support for using Xbox controllers with Steam/RetroArch/etc"
 		},
 		{
+			"id": "moonlight",
+			"label": "Moonlight",
+			"install": "pkg add moonlight-qt"
+		},
+		{
 			"id": "battlenet",
 			"label": "Battle.net",
 			"install": "install gaming battlenet",
@@ -746,9 +891,15 @@
 		},
 		{
 			"id": "heroic",
-			"label": "Heroic (Epic Games)",
+			"label": "Heroic Launcher",
 			"install": "install gaming heroic",
 			"summary": "Install Heroic Games Launcher (Epic, GOG, Amazon Prime Gaming) with graphics drivers"
+		},
+		{
+			"id": "tools",
+			"label": "Gaming Tools",
+			"install": "install gaming tools",
+			"summary": "Install gaming performance tools (MangoHud, Gamescope, GameMode)"
 		}
 	],
 	"tryOmarchy": {
