@@ -1,7 +1,7 @@
 {
 	"repo": "basecamp/omarchy",
-	"ref": "v4.6.0",
-	"version": "4.6.0",
+	"ref": "v4.6.1",
+	"version": "4.6.1",
 	"packages": {
 		"base": [
 			"adwaita-cursors",
@@ -260,7 +260,7 @@
 			"cyan": "#94e2d5",
 			"blue": "#89b4fa",
 			"magenta": "#f5c2e7",
-			"preview": "themes/builtin/catppuccin-6aec71b1.webp"
+			"preview": "themes/builtin/catppuccin-d3df0471.webp"
 		},
 		"catppuccin-latte": {
 			"mode": "light",
@@ -273,7 +273,7 @@
 			"cyan": "#179299",
 			"blue": "#1e66f5",
 			"magenta": "#ea76cb",
-			"preview": "themes/builtin/catppuccin-latte-34451314.webp"
+			"preview": "themes/builtin/catppuccin-latte-68156d6a.webp"
 		},
 		"ethereal": {
 			"mode": "dark",
@@ -286,7 +286,7 @@
 			"cyan": "#a3bfd1",
 			"blue": "#7d82d9",
 			"magenta": "#c89dc1",
-			"preview": "themes/builtin/ethereal-82e32799.webp"
+			"preview": "themes/builtin/ethereal-f536cfc4.webp"
 		},
 		"everforest": {
 			"mode": "dark",
@@ -299,7 +299,7 @@
 			"cyan": "#83c092",
 			"blue": "#7fbbb3",
 			"magenta": "#d699b6",
-			"preview": "themes/builtin/everforest-8dd1112d.webp"
+			"preview": "themes/builtin/everforest-bb25d7cf.webp"
 		},
 		"flexoki-light": {
 			"mode": "light",
@@ -312,7 +312,7 @@
 			"cyan": "#3aa99f",
 			"blue": "#205ea6",
 			"magenta": "#ce5d97",
-			"preview": "themes/builtin/flexoki-light-fd26e903.webp"
+			"preview": "themes/builtin/flexoki-light-af97044c.webp"
 		},
 		"gruvbox": {
 			"mode": "dark",
@@ -325,7 +325,7 @@
 			"cyan": "#89b482",
 			"blue": "#7daea3",
 			"magenta": "#d3869b",
-			"preview": "themes/builtin/gruvbox-b58c6105.webp"
+			"preview": "themes/builtin/gruvbox-d7d56b0b.webp"
 		},
 		"hackerman": {
 			"mode": "dark",
@@ -338,7 +338,7 @@
 			"cyan": "#7cf8f7",
 			"blue": "#829dd4",
 			"magenta": "#86a7df",
-			"preview": "themes/builtin/hackerman-cd9179bc.webp"
+			"preview": "themes/builtin/hackerman-e494322d.webp"
 		},
 		"jade-horse": {
 			"mode": "dark",
@@ -351,7 +351,7 @@
 			"cyan": "#86c7c5",
 			"blue": "#96b7d0",
 			"magenta": "#b7a1c8",
-			"preview": "themes/builtin/jade-horse-af3c19d8.webp"
+			"preview": "themes/builtin/jade-horse-978a4809.webp"
 		},
 		"kanagawa": {
 			"mode": "dark",
@@ -364,7 +364,7 @@
 			"cyan": "#6a9589",
 			"blue": "#7e9cd8",
 			"magenta": "#957fb8",
-			"preview": "themes/builtin/kanagawa-15da0d3d.webp"
+			"preview": "themes/builtin/kanagawa-561cf89f.webp"
 		},
 		"last-horizon": {
 			"mode": "dark",
@@ -377,7 +377,7 @@
 			"cyan": "#a5a0b6",
 			"blue": "#b59790",
 			"magenta": "#c4d8e2",
-			"preview": "themes/builtin/last-horizon-f3685548.webp"
+			"preview": "themes/builtin/last-horizon-a039c19b.webp"
 		},
 		"lumon": {
 			"mode": "dark",
@@ -390,7 +390,7 @@
 			"cyan": "#b4e4f6",
 			"blue": "#6fb8e3",
 			"magenta": "#8bc9eb",
-			"preview": "themes/builtin/lumon-24c4d2c5.webp"
+			"preview": "themes/builtin/lumon-ceb5b2a0.webp"
 		},
 		"lupine": {
 			"mode": "light",
@@ -403,7 +403,7 @@
 			"cyan": "#0c67de",
 			"blue": "#3264eb",
 			"magenta": "#8a4ad7",
-			"preview": "themes/builtin/lupine-4dfba628.webp"
+			"preview": "themes/builtin/lupine-0d5edcfd.webp"
 		},
 		"matte-black": {
 			"mode": "dark",
@@ -416,7 +416,7 @@
 			"cyan": "#bebebe",
 			"blue": "#e68e0d",
 			"magenta": "#d35f5f",
-			"preview": "themes/builtin/matte-black-92ed90b7.webp"
+			"preview": "themes/builtin/matte-black-8d5378f0.webp"
 		},
 		"miasma": {
 			"mode": "dark",
@@ -429,7 +429,7 @@
 			"cyan": "#c9a554",
 			"blue": "#78824b",
 			"magenta": "#bb7744",
-			"preview": "themes/builtin/miasma-28d93d82.webp"
+			"preview": "themes/builtin/miasma-d3a7e9cb.webp"
 		},
 		"nord": {
 			"mode": "dark",
@@ -442,7 +442,7 @@
 			"cyan": "#88c0d0",
 			"blue": "#81a1c1",
 			"magenta": "#b48ead",
-			"preview": "themes/builtin/nord-7c6ec3da.webp"
+			"preview": "themes/builtin/nord-da74555f.webp"
 		},
 		"retro-82": {
 			"mode": "dark",
@@ -455,7 +455,7 @@
 			"cyan": "#8cbfb8",
 			"blue": "#3f8f8a",
 			"magenta": "#3f8f8a",
-			"preview": "themes/builtin/retro-82-368797cd.webp"
+			"preview": "themes/builtin/retro-82-cad86295.webp"
 		},
 		"ristretto": {
 			"mode": "dark",
@@ -468,7 +468,7 @@
 			"cyan": "#85dacc",
 			"blue": "#f38d70",
 			"magenta": "#a8a9eb",
-			"preview": "themes/builtin/ristretto-2c72e161.webp"
+			"preview": "themes/builtin/ristretto-8460a561.webp"
 		},
 		"rose-pine": {
 			"mode": "light",
@@ -481,7 +481,7 @@
 			"cyan": "#d7827e",
 			"blue": "#56949f",
 			"magenta": "#907aa9",
-			"preview": "themes/builtin/rose-pine-adb58f2a.webp"
+			"preview": "themes/builtin/rose-pine-7ce4fbe9.webp"
 		},
 		"solitude": {
 			"mode": "dark",
@@ -494,7 +494,7 @@
 			"cyan": "#707070",
 			"blue": "#798186",
 			"magenta": "#aeaeae",
-			"preview": "themes/builtin/solitude-6daee114.webp"
+			"preview": "themes/builtin/solitude-efe60832.webp"
 		},
 		"starship": {
 			"mode": "dark",
@@ -507,7 +507,7 @@
 			"cyan": "#a6dcef",
 			"blue": "#8fb8de",
 			"magenta": "#ff8fa3",
-			"preview": "themes/builtin/starship-934143f1.webp"
+			"preview": "themes/builtin/starship-059d9b03.webp"
 		},
 		"tokyo-night": {
 			"mode": "dark",
@@ -520,7 +520,7 @@
 			"cyan": "#449dab",
 			"blue": "#7aa2f7",
 			"magenta": "#ad8ee6",
-			"preview": "themes/builtin/tokyo-night-9afd06ae.webp"
+			"preview": "themes/builtin/tokyo-night-d03cdef9.webp"
 		},
 		"vantablack": {
 			"mode": "dark",
@@ -533,7 +533,7 @@
 			"cyan": "#b0b0b0",
 			"blue": "#8d8d8d",
 			"magenta": "#9b9b9b",
-			"preview": "themes/builtin/vantablack-623a5310.webp"
+			"preview": "themes/builtin/vantablack-50d6f92e.webp"
 		},
 		"white": {
 			"mode": "light",
@@ -546,7 +546,7 @@
 			"cyan": "#3e3e3e",
 			"blue": "#1a1a1a",
 			"magenta": "#2e2e2e",
-			"preview": "themes/builtin/white-5cb167cd.webp"
+			"preview": "themes/builtin/white-0b2f7ee1.webp"
 		}
 	},
 	"browsers": [
